@@ -1,6 +1,6 @@
 # Dudamel End User License Agreement
 
-**Version:** 0.4 (draft) · **Last updated:** 2026-11-17
+**Version:** 0.5 (draft) · **Last updated:** 2026-11-25
 
 > **DRAFT — NOT IN FORCE.** This agreement has not yet been reviewed by a licensed attorney and
 > does not bind anyone until Dudamel LLC publishes it with an effective date. Bracketed text
@@ -33,8 +33,8 @@ individual arbitration.
   command-line tools, npm packages, the dashboard, updates, and the Documentation.
 - **Documentation**: the user guides and technical documentation we make available for the
   Software.
-- **Order**: an order form, online checkout, quote or subscription agreement for Business Use,
-  signed or accepted by you and Dudamel.
+- **Order**: an order form, online checkout, quote or subscription agreement for a paid plan,
+  support or other services, signed or accepted by you and Dudamel.
 - **License Key**: the signed token that activates a plan and its limits in an instance of the
   Software.
 - **Personal Use**: use by one natural person, for their own purposes, that is not commercial,
@@ -42,6 +42,11 @@ individual arbitration.
 - **Business Use**: any use other than Personal Use, including any use by or on behalf of a
   company, organisation, public body or professional.
 - **Authorized Users**: your employees, contractors and agents whom you allow to use the Software.
+- **Modifications**: changes, extensions, additions and other derivative works of the Software
+  made by you, by your Authorized Users or on your behalf, including integrations, MCP servers,
+  agents, skills, workflows and changes to its source code.
+- **Dudamel Repositories**: the source-code repositories that hold the Software, in the
+  `agents-squad` GitHub organization or any successor location Dudamel designates.
 - **Customer Data**: all data, content, credentials and files that you or your Authorized Users
   put into, connect to or process with the Software, including Inputs and Outputs.
 - **Inputs**: prompts, instructions, files, workflow definitions, context and other material
@@ -57,23 +62,42 @@ individual arbitration.
 
 ## 2. License grant
 
-**2.1 Personal Use.** Subject to this Agreement, Dudamel grants you a personal, revocable,
-non-exclusive, non-transferable, non-sublicensable license to install and use the Software for
-Personal Use only, free of charge. The free plan currently has no usage limits; Dudamel may
-introduce them in a future version of the Software or of this Agreement, and any limits that
-apply will be stated in your License Key. The Software obtains a free Community License Key for your instance on its
-own (section 4.1); a Community License Key authorizes Personal Use only.
+**2.1 Community License: Personal Use and Business Use.** Subject to this Agreement, Dudamel
+grants you a non-exclusive, non-transferable, non-sublicensable license, free of charge and
+without time limit, to install, use, modify and extend the Software, by yourself and by your
+Authorized Users, for Personal Use and for Business Use, including your internal business
+purposes. The free plan currently has no usage limits; Dudamel may introduce them in a future
+version of the Software or of this Agreement, and any limits that apply will be stated in your
+License Key. The Software obtains a free Community License Key for your instance on its own
+(section 4.1); a Community License Key authorizes both Personal Use and Business Use.
 
-**2.2 Business Use.** Business Use requires a paid subscription under an Order. Subject to this
-Agreement and to your payment of the fees, Dudamel grants you a non-exclusive, non-transferable,
-non-sublicensable license, during the subscription term stated in the Order, to install and use
-the Software for your internal business purposes, by your Authorized Users, within the scope and
-limits stated in the Order and in your License Key.
+**2.2 Paid plans.** Business Use does not require a paid plan. Dudamel may offer paid plans with
+additional features, limits or support. Subject to this Agreement and to your payment of the
+fees, a paid plan extends the license of section 2.1, during the subscription term stated in the
+Order, to the scope and limits stated in the Order and in your License Key.
 
 **2.3 Evaluation.** If Dudamel gives you an evaluation or trial license, you may use the Software
 only to evaluate it, for the period Dudamel specifies, and section 16.2(A) applies.
 
-**2.4 Reservation of rights.** The Software is licensed, not sold. Dudamel and its licensors
+**2.4 Modifications and extensions.**
+
+1. You may make Modifications for your Personal Use or Business Use, and run the Software as
+   modified, under the license of section 2.1 or of your paid plan.
+2. Dudamel may invite administrators of your instance whom you designate to the Dudamel
+   Repositories, so that they can read the source code and propose or make changes there. Their
+   access is governed by this Agreement and by the permissions Dudamel gives them on those
+   repositories, and Dudamel may adjust or withdraw it on notice.
+3. As between you and Dudamel, Modifications that you keep for yourself are yours, subject to
+   Dudamel's rights in the Software they are built on.
+4. A Modification contributed to the Dudamel Repositories (for example by pushing a commit or
+   opening a pull request) becomes part of the Software. You grant Dudamel a perpetual,
+   irrevocable, worldwide, royalty-free, non-exclusive license to use, copy, modify, distribute
+   and sublicense it as part of the Software, and you represent that you have the right to grant
+   that license. [Licence or assignment of contributions: to confirm with counsel.]
+5. Problems caused by a Modification are not covered by any support, warranty or indemnity that
+   an Order provides, and section 15.1(b) does not apply to the Software as modified.
+
+**2.5 Reservation of rights.** The Software is licensed, not sold. Dudamel and its licensors
 keep all rights, title and interest in the Software, including all intellectual property rights.
 No rights are granted except those expressly stated in this Agreement.
 
@@ -81,18 +105,17 @@ No rights are granted except those expressly stated in this Agreement.
 
 You must not, and must not allow anyone else to:
 
-1. copy, modify, translate or create derivative works of the Software, except for copies needed
-   to install and back up the Software as the Documentation describes;
-2. distribute, sublicense, sell, rent, lease, lend or otherwise make the Software available to
-   any third party, including as a hosted, managed or white-label service, unless an Order
-   expressly allows it;
-3. reverse engineer, decompile or disassemble the Software, except to the extent applicable law
-   expressly permits it despite this restriction;
-4. remove, disable, bypass or tamper with License Key verification, usage limits or any other
-   technical protection in the Software, or share a License Key outside the scope of your Order;
-5. use the Software to build or train a competing product or service;
-6. remove or alter any copyright, trademark or other proprietary notice;
-7. use the Software in breach of the Acceptable Use Policy (`legal/ACCEPTABLE-USE-POLICY.md`),
+1. distribute, sublicense, sell, rent, lease, lend or otherwise make the Software, with or
+   without Modifications, available to any third party other than your Authorized Users,
+   including as a hosted, managed or white-label service, unless an Order expressly allows it
+   (contributing a Modification to the Dudamel Repositories under section 2.4 is not
+   distribution);
+2. remove, disable, bypass or tamper with License Key verification, usage limits or any other
+   technical protection in the Software, including through a Modification, or share a License
+   Key outside your organization or the scope of your Order;
+3. use the Software to build or train a competing product or service;
+4. remove or alter any copyright, trademark or other proprietary notice;
+5. use the Software in breach of the Acceptable Use Policy (`legal/ACCEPTABLE-USE-POLICY.md`),
    which forms part of this Agreement, or of any applicable law.
 
 ## 4. License Keys and verification
@@ -250,7 +273,7 @@ the Software or of your License Keys.
 
 ## 11. Fees
 
-Fees, billing frequency and payment terms for Business Use are set out in the Order. Fees are
+Fees, billing frequency and payment terms for paid plans are set out in the Order. Fees are
 exclusive of taxes, which you will pay (except taxes on Dudamel's income). Unless the Order says
 otherwise, fees are non-refundable and subscriptions renew automatically for successive periods
 equal to the initial term unless either party gives notice of non-renewal before the end of the
@@ -266,7 +289,9 @@ restriction or obligation to you.
 
 The Software, including its source code, structure, License Keys and any non-public information
 about it, is Dudamel's confidential information. You will not disclose it to third parties and
-will protect it with at least reasonable care. An Order may add mutual confidentiality terms.
+will protect it with at least reasonable care. You may share it with your Authorized Users who
+need it to use, modify or extend the Software, provided they are bound by confidentiality
+obligations at least as protective as this section. An Order may add mutual confidentiality terms.
 Confidential information does not include information that is or becomes publicly available
 through no breach of this Agreement, that you lawfully knew or received without a duty of
 confidentiality, or that you develop independently. The public availability of container images,
@@ -329,9 +354,9 @@ CAUSED AND UNDER ANY THEORY OF LIABILITY (CONTRACT, TORT INCLUDING NEGLIGENCE, S
 OTHERWISE), EVEN IF DUDAMEL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
 **16.2 Cap.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, DUDAMEL'S TOTAL AGGREGATE LIABILITY ARISING
-OUT OF OR RELATED TO THIS AGREEMENT WILL NOT EXCEED: (A) FOR PERSONAL USE OR EVALUATION, ONE
-HUNDRED U.S. DOLLARS (USD 100); AND (B) FOR BUSINESS USE, THE FEES ACTUALLY PAID BY YOU TO DUDAMEL
-UNDER THE ORDER GIVING RISE TO THE CLAIM IN THE TWELVE (12) MONTHS BEFORE THE EVENT GIVING RISE TO
+OUT OF OR RELATED TO THIS AGREEMENT WILL NOT EXCEED: (A) FOR USE UNDER THE COMMUNITY LICENSE
+(SECTION 2.1) OR AN EVALUATION, ONE HUNDRED U.S. DOLLARS (USD 100); AND (B) FOR USE UNDER A PAID
+PLAN, THE FEES ACTUALLY PAID BY YOU TO DUDAMEL UNDER THE ORDER GIVING RISE TO THE CLAIM IN THE TWELVE (12) MONTHS BEFORE THE EVENT GIVING RISE TO
 THE LIABILITY.
 
 **16.3 Basis of the bargain.** The limitations in sections 14, 15 and 16 are an essential basis
@@ -348,17 +373,18 @@ its exclusion, or for any other liability that cannot be excluded or limited und
 ## 17. Term and termination
 
 **17.1** This Agreement applies from when you first accept it or use the Software until
-terminated. A Business Use license lasts for the subscription term in the Order.
+terminated. A paid plan lasts for the subscription term in the Order; when it ends without
+renewal, the Community License of section 2.1 continues to apply.
 
 **17.2** Dudamel may terminate this Agreement or any license under it immediately on notice if
 you breach sections 3, 10 or the Acceptable Use Policy, or fail to cure any other material breach
 within thirty (30) days of notice. You may terminate it at any time by ceasing all use of the
-Software and, for Business Use, under the terms of your Order.
+Software and, for a paid plan, under the terms of your Order.
 
 **17.3** On termination or expiry, your licenses end, you must stop using the Software and
 uninstall it, and any unpaid fees become due. You remain responsible for exporting Customer Data
 from your instance before you uninstall it. Sections 1, 3, 5.2, 5.3, 7, 8, 9, 11 (for amounts
-owed), 2.4, 4.4, 12–16, 17.3, 18–20 and 21 survive.
+owed), 2.4(3)–(5), 2.5, 4.4, 12–16, 17.3, 18–20 and 21 survive.
 
 **17.4 Suspension.** Dudamel may decline to renew, or revoke, your License Key, and may suspend any
 support, with or without notice, if it reasonably believes that you are in breach of section 3 or
@@ -390,7 +416,7 @@ Dudamel may update this Agreement or the Acceptable Use Policy. Each version car
 number and date. Dudamel will give at least thirty (30) days' notice of a material change, in the
 Software, by email to the contact on file, or in the release notes, before it applies to you. An
 updated version applies to you when you accept it in the Software, which may be required before
-you can use a new version of the Software, or, for Business Use, from the start of the first
+you can use a new version of the Software, or, for a paid plan, from the start of the first
 subscription term that begins after that notice period. If you do not agree to a change, you may
 stop using the Software or not renew your subscription, and the version you last accepted
 continues to apply until the end of your current subscription term. Changes required by law, or to

@@ -459,6 +459,8 @@ services:
     environment:
       DATABASE_URL: ${DATABASE_URL:-postgresql://${POSTGRES_USER:-dudamel}:${POSTGRES_PASSWORD}@postgresql:5432/${POSTGRES_DB:-dudamel}}
       VAULT_ADDR: http://vault:8200
+      # The VFS store keeps binaries and big text files in the object storage (vfs/<hash>).
+      STORAGE_ENDPOINT: http://seaweedfs:8333
     volumes:
       - dudamel-vault-shared:/vault/shared:ro
       - dudamel-context-data:/data
@@ -466,6 +468,8 @@ services:
     # DB on startup via waitForDatabaseReady.
     depends_on:
       vault:
+        condition: service_healthy
+      seaweedfs:
         condition: service_healthy
       orchestrator:
         condition: service_started

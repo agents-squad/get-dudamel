@@ -1,6 +1,6 @@
 # Dudamel Acceptable Use Policy
 
-**Version:** 0.4 (draft) · **Last updated:** 2026-11-17
+**Version:** 0.5 (draft) · **Last updated:** 2026-11-25
 
 > **DRAFT — NOT IN FORCE.** Pending review by a licensed attorney, together with `EULA.md`.
 
