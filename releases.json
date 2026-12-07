@@ -1,5 +1,11 @@
 [
   {
+    "version": "2026.12.07-1",
+    "publishedAt": "2026-12-07T20:13:12.986Z",
+    "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.07-1",
+    "notes": "## What's Changed\n* fix: pool de IA en coding steps — cache renovado con el registry y session limit transitorio by @svallejos in https://github.com/agents-squad/dudamel/pull/717\n* fix(mcp-github): clone_repo mintea un token fresco cuando queda embebido en el remote by @svallejos in https://github.com/agents-squad/dudamel/pull/719\n\n\n**Full Changelog**: https://github.com/agents-squad/dudamel/compare/v2026.12.05-1...v2026.12.07-1\n"
+  },
+  {
     "version": "2026.12.05-1",
     "publishedAt": "2026-12-05T20:43:54.923Z",
     "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.05-1",
