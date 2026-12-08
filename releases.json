@@ -1,5 +1,11 @@
 [
   {
+    "version": "2026.12.08-1",
+    "publishedAt": "2026-12-08T19:49:10.165Z",
+    "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.08-1",
+    "notes": "## What's Changed\n* Revisar propuestas desde el MCP: veredictos y bypass con la credencial propia de la persona by @svallejos in https://github.com/agents-squad/dudamel/pull/718\n* feat(mcp-github): mark_pr_ready_for_review — sacar un PR de borrador con token por llamada by @svallejos in https://github.com/agents-squad/dudamel/pull/720\n* docs(legal): términos 1.0 en vigor, sin borrador ni marcadores by @EdwinAlvrdo in https://github.com/agents-squad/dudamel/pull/711\n\n\n**Full Changelog**: https://github.com/agents-squad/dudamel/compare/v2026.12.07-1...v2026.12.08-1\n"
+  },
+  {
     "version": "2026.12.07-1",
     "publishedAt": "2026-12-07T20:13:12.986Z",
     "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.07-1",
