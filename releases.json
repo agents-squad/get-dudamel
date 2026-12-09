@@ -1,5 +1,11 @@
 [
   {
+    "version": "2026.12.09-1",
+    "publishedAt": "2026-12-09T12:18:06.438Z",
+    "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.09-1",
+    "notes": "## What's Changed\n* feat(dsl): requireSuccess: false también en los pasos mcp by @svallejos in https://github.com/agents-squad/dudamel/pull/721\n\n\n**Full Changelog**: https://github.com/agents-squad/dudamel/compare/v2026.12.08-1...v2026.12.09-1\n"
+  },
+  {
     "version": "2026.12.08-1",
     "publishedAt": "2026-12-08T19:49:10.165Z",
     "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.08-1",
