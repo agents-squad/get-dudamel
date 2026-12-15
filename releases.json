@@ -1,5 +1,11 @@
 [
   {
+    "version": "2026.12.15-1",
+    "publishedAt": "2026-12-15T15:14:04.941Z",
+    "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.15-1",
+    "notes": "## What's Changed\n* Athena: integración + MCP runner wrapper sobre el MCP de AWS Labs by @EdwinAlvrdo in https://github.com/agents-squad/dudamel/pull/713\n\n\n**Full Changelog**: https://github.com/agents-squad/dudamel/compare/v2026.12.09-1...v2026.12.15-1\n"
+  },
+  {
     "version": "2026.12.09-1",
     "publishedAt": "2026-12-09T12:18:06.438Z",
     "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.09-1",
