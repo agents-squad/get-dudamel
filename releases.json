@@ -1,5 +1,11 @@
 [
   {
+    "version": "2026.12.25-1",
+    "publishedAt": "2026-12-25T10:57:58.898Z",
+    "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.25-1",
+    "notes": "## What's Changed\n* fix(mcp-linear): servir las tools snake_case de los workflows desde GraphQL by @svallejos in https://github.com/agents-squad/dudamel/pull/723\n\n\n**Full Changelog**: https://github.com/agents-squad/dudamel/compare/v2026.12.16-1...v2026.12.25-1\n"
+  },
+  {
     "version": "2026.12.16-1",
     "publishedAt": "2026-12-16T16:29:22.997Z",
     "url": "https://github.com/agents-squad/get-dudamel/releases/tag/v2026.12.16-1",
